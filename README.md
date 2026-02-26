@@ -31,6 +31,12 @@ To compile and run this project, you will need:
 - `qmake` (included with Qt)
 - `make` (or `nmake`/`mingw32-make` depending on your OS)
 
+On Ubuntu/Debian (or WSL), you can install the required Qt 5 development packages with:
+
+```bash
+sudo apt update && sudo apt install -y qtbase5-dev qt5-qmake build-essential
+```
+
 ### Build Instructions
 
 1. **Clone the repository**
